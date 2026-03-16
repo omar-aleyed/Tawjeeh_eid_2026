@@ -5,11 +5,10 @@ import { useEffect, useMemo, useState } from "react";
 const PUBLIC_ID = "eid-card-2026";
 
 const fontFamily = "Cairo";
-const fontSize = 110;
 const fontWeight = "bold";
 const textColor = "14634f";
-const yOffset = 880;
-
+const fontSize = 100;
+const yOffset = 875;
 function encodeOverlayText(text: string) {
   return encodeURIComponent(text.trim()).replace(/%20/g, "%2520");
 }
